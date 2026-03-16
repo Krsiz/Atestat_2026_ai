@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<title>Captcha AI</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+
+<h1>Captcha AI Recognizer</h1>
+
+<button id="themeToggle">🌙</button>
+
+</header>
+
+<canvas id="network"></canvas>
+
+<div class="container">
+
+<div id="drop-zone">
+<p>Drag & Drop CAPTCHA</p>
+<p>or</p>
+<input type="file" id="fileInput" accept="image/*">
+</div>
+
+<div class="preview-container">
+<img id="preview">
+<div id="scan-line"></div>
+</div>
+
+<div id="loading" class="hidden">
+<p>AI scanning image...</p>
+<div class="loader"></div>
+</div>
+
+<div id="result" class="hidden">
+
+<h2>Prediction</h2>
+
+<div id="characters"></div>
+
+<div id="confidence-bars"></div>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
